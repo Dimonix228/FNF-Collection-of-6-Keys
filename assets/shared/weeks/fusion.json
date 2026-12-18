@@ -1,0 +1,40 @@
+{
+	"songs": [
+		[
+			"fusion-reactor",
+			"fusion",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"resplandor",
+			"fusion",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"difficulties": "Canon, Mania",
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"storyName": "Orange Shaggy Week",
+	"weekName": "Orange Shaggy Week",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"hideStoryMode": true,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}

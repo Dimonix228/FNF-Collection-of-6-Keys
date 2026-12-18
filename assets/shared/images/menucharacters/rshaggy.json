@@ -1,0 +1,11 @@
+{
+	"idle_anim": "M RShaggy Idle",
+	"image": "Menu_RShaggy",
+	"position": [
+		0,
+		20
+	],
+	"flipX": false,
+	"scale": 0.95,
+	"confirm_anim": "M Dad Idle"
+}

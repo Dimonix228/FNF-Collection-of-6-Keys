@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				377
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "NewTiredShaggy_idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-19,
+				377
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "NewTiredShaggy_right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				378
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "NewTiredShaggy_down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-5,
+				389
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "NewTiredShaggy_up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				4,
+				375
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "NewTiredShaggy_left",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/energetTiredShaggy",
+	"position": [
+		0,
+		300
+	],
+	"healthicon": "energet",
+	"flip_x": false,
+	"healthbar_colors": [
+		34,
+		77,
+		50
+	],
+	"camera_position": [
+		120,
+		-350
+	],
+	"sing_duration": 4,
+	"scale": 0.9
+}

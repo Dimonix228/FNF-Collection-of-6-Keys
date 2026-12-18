@@ -1,0 +1,190 @@
+{
+	"song": {
+		"speed": 3,
+		"stage": "tired",
+		"player1": "bf_desesperate",
+		"player2": "newtiredshaggy",
+		"player3": null,
+		"events": [
+			[
+				0,
+				[
+					[
+						"Set CamZoom",
+						"1",
+						""
+					],
+					[
+						"Set Cam Speed",
+						"6",
+						""
+					],
+					[
+						"Change Character",
+						"BF",
+						"bf"
+					]
+				]
+			],
+			[
+				12800,
+				[
+					[
+						"Change Character",
+						"BF",
+						"bf_desesperate"
+					],
+					[
+						"Set CamZoom",
+						"0.5",
+						""
+					],
+					[
+						"Set Cam Speed",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				25600,
+				[
+					[
+						"Set CamZoom",
+						"0.8",
+						""
+					],
+					[
+						"Set Cam Speed",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				28800,
+				[
+					[
+						"Set CamZoom",
+						"0.6",
+						""
+					]
+				]
+			],
+			[
+				32000,
+				[
+					[
+						"Set CamZoom",
+						"0.8",
+						""
+					]
+				]
+			],
+			[
+				38400,
+				[
+					[
+						"Set CamZoom",
+						"0.55",
+						""
+					],
+					[
+						"Set Cam Speed",
+						"4",
+						""
+					]
+				]
+			],
+			[
+				51200,
+				[
+					[
+						"Set CamZoom",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				64000,
+				[
+					[
+						"Set CamZoom",
+						"0.7",
+						""
+					],
+					[
+						"Set Cam Speed",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				76800,
+				[
+					[
+						"Set CamZoom",
+						"0.55",
+						""
+					]
+				]
+			],
+			[
+				88800,
+				[
+					[
+						"Set CamZoom",
+						"1",
+						"1"
+					]
+				]
+			],
+			[
+				89600,
+				[
+					[
+						"Set CamZoom",
+						"0.8",
+						""
+					],
+					[
+						"Set Cam Speed",
+						"4",
+						""
+					],
+					[
+						"Change Character",
+						"dad",
+						"energetshag"
+					]
+				]
+			],
+			[
+				115200,
+				[
+					[
+						"Set CamZoom",
+						"0.6",
+						""
+					],
+					[
+						"Set Cam Speed",
+						"2",
+						""
+					]
+				]
+			]
+		],
+		"notes": [],
+		"splashSkin": "noteSplashes",
+		"validScore": false,
+		"gfVersion": "0",
+		"bpm": 150,
+		"mania": 3,
+		"arrowSkin": "",
+		"needsVoices": true,
+		"song": "Last-Stand"
+	}
+}

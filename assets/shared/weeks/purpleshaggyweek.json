@@ -1,0 +1,40 @@
+{
+	"storyName": "Purple Shaggy Week",
+	"difficulties": "Canon, Mania",
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"songs": [
+		[
+			"spark",
+			"shaggypurple",
+			[
+				255,
+				200,
+				35
+			]
+		],
+		[
+			"Double-God-Gateway",
+			"shaggypurple",
+			[
+				255,
+				195,
+				0
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "Purple Shaggy Week"
+}

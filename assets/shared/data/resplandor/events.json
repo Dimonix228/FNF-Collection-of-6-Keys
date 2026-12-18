@@ -1,0 +1,240 @@
+{
+	"song": {
+		"speed": 3,
+		"stage": "fusion",
+		"player1": "bf",
+		"player2": "fusion",
+		"player3": null,
+		"events": [
+			[
+				7680,
+				[
+					[
+						"Set CamZoom",
+						"1",
+						""
+					],
+					[
+						"Set Cam Speed",
+						"6",
+						""
+					]
+				]
+			],
+			[
+				23040,
+				[
+					[
+						"Set Cam Speed",
+						"0.5",
+						""
+					],
+					[
+						"Set CamZoom",
+						"0.7",
+						""
+					]
+				]
+			],
+			[
+				63360,
+				[
+					[
+						"Set CamZoom",
+						"1",
+						""
+					],
+					[
+						"Set Cam Speed",
+						"2",
+						""
+					]
+				]
+			],
+			[
+				78720,
+				[
+					[
+						"Set CamZoom",
+						"0.6",
+						""
+					]
+				]
+			],
+			[
+				109440,
+				[
+					[
+						"Set CamZoom",
+						"0.8",
+						""
+					],
+					[
+						"Set Cam Speed",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				117120,
+				[
+					[
+						"Set CamZoom",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				132480,
+				[
+					[
+						"Set CamZoom",
+						"0.6",
+						""
+					]
+				]
+			],
+			[
+				134400,
+				[
+					[
+						"Set CamZoom",
+						"1.2",
+						""
+					]
+				]
+			],
+			[
+				138240,
+				[
+					[
+						"Set CamZoom",
+						"0.7",
+						""
+					]
+				]
+			],
+			[
+				142080,
+				[
+					[
+						"Set CamZoom",
+						"1.2",
+						""
+					]
+				]
+			],
+			[
+				145920,
+				[
+					[
+						"Set CamZoom",
+						"0.6",
+						""
+					]
+				]
+			],
+			[
+				165120,
+				[
+					[
+						"Set CamZoom",
+						"1.3",
+						""
+					]
+				]
+			],
+			[
+				180480,
+				[
+					[
+						"Set CamZoom",
+						"0.7",
+						""
+					]
+				]
+			],
+			[
+				195840,
+				[
+					[
+						"Set CamZoom",
+						"1.4",
+						""
+					]
+				]
+			],
+			[
+				199680,
+				[
+					[
+						"Set CamZoom",
+						"0.6",
+						""
+					]
+				]
+			],
+			[
+				203520,
+				[
+					[
+						"Set CamZoom",
+						"1.4",
+						""
+					]
+				]
+			],
+			[
+				207360,
+				[
+					[
+						"Set CamZoom",
+						"0.6",
+						""
+					]
+				]
+			],
+			[
+				211200,
+				[
+					[
+						"Set CamZoom",
+						"0.8",
+						""
+					]
+				]
+			],
+			[
+				218880,
+				[
+					[
+						"Set CamZoom",
+						"1.5",
+						""
+					]
+				]
+			],
+			[
+				220800,
+				[
+					[
+						"Set CamZoom",
+						"0.6",
+						""
+					]
+				]
+			]
+		],
+		"notes": [],
+		"splashSkin": "noteSplashes",
+		"validScore": false,
+		"gfVersion": "0",
+		"bpm": 250,
+		"mania": 3,
+		"arrowSkin": "",
+		"needsVoices": true,
+		"song": "Resplandor"
+	}
+}

@@ -1,0 +1,51 @@
+{
+	"storyName": "The Depressed",
+	"difficulties": "Mania, Canon",
+	"hideFreeplay": false,
+	"weekBackground": "menustagetired",
+	"weekBefore": "",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStorymode": false,
+	"weekCharacters": [
+		"tired",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"Adagio",
+			"sadshaggy",
+			[
+				30,
+				80,
+				50
+			]
+		],
+		[
+			"Last Stand",
+			"sadshaggy",
+			[
+				50,
+				100,
+				70
+			]
+		],
+		[
+			"Energet",
+			"energet",
+			[
+				50,
+				120,
+				70
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"hiddenUntilUnlocked": false,
+	"weekName": "tired"
+}

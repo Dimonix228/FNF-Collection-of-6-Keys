@@ -1,0 +1,40 @@
+{
+	"songs": [
+		[
+			"mild-mania",
+			"icon-mild",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"purple-power",
+			"icon-purohaggy",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"difficulties": "Canon, 7k",
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"storyName": "shagy",
+	"weekName": "shagy",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"hideStoryMode": true,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}

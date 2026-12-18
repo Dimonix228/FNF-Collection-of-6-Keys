@@ -1,0 +1,31 @@
+{
+	"storyName": "Leviatan",
+	"difficulties": "Canon",
+	"hideFreeplay": false,
+	"weekBackground": "halloween",
+	"weekBefore": "",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"Leviatan",
+			"sshaggy",
+			[
+				175,
+				175,
+				225
+			]
+		]
+	],
+	"weekCharacters": [
+		"Shaggy",
+		"bf",
+		"gf"
+	],
+	"weekName": "Leviatan"
+}

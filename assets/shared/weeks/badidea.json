@@ -1,0 +1,31 @@
+{
+	"songs": [
+		[
+			"bad-idea-god",
+			"pog-god",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"difficulties": "Canon, Mania",
+	"weekCharacters": [
+		"dad",
+		"bf",
+		"gf"
+	],
+	"storyName": "Scared Shaggy God",
+	"weekName": "Scared Shaggy God",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"hideStoryMode": true,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}

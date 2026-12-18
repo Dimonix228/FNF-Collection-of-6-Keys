@@ -1,0 +1,125 @@
+{
+	"song": {
+		"speed": 2.8,
+		"stage": "tired",
+		"player1": "bf_desesperate",
+		"player2": "energetshag",
+		"player3": null,
+		"events": [
+			[
+				6857.14285714286,
+				[
+					[
+						"Set CamZoom",
+						"0.7",
+						"10"
+					],
+					[
+						"Set Cam Speed",
+						"3",
+						""
+					]
+				]
+			],
+			[
+				89142.8571428571,
+				[
+					[
+						"Set CamZoom",
+						".55",
+						""
+					],
+					[
+						"Set Cam Speed",
+						"1",
+						""
+					]
+				]
+			],
+			[
+				101142.857142857,
+				[
+					[
+						"Set CamZoom",
+						"0.7",
+						""
+					],
+					[
+						"Add Camera Zoom",
+						"",
+						""
+					]
+				]
+			],
+			[
+				101571.428571429,
+				[
+					[
+						"Set CamZoom",
+						"0.8",
+						""
+					],
+					[
+						"Add Camera Zoom",
+						"",
+						""
+					]
+				]
+			],
+			[
+				102000,
+				[
+					[
+						"Set CamZoom",
+						"0.9",
+						""
+					],
+					[
+						"Add Camera Zoom",
+						"",
+						""
+					]
+				]
+			],
+			[
+				102428.571428571,
+				[
+					[
+						"Set CamZoom",
+						"1",
+						""
+					],
+					[
+						"Add Camera Zoom",
+						"",
+						""
+					]
+				]
+			],
+			[
+				102857.142857143,
+				[
+					[
+						"Set CamZoom",
+						"0.7",
+						""
+					],
+					[
+						"Set Cam Speed",
+						"3",
+						""
+					]
+				]
+			]
+		],
+		"notes": [],
+		"splashSkin": "noteSplashes",
+		"validScore": false,
+		"gfVersion": "0",
+		"bpm": 140,
+		"mania": 5,
+		"arrowSkin": "",
+		"needsVoices": true,
+		"song": "Energet"
+	}
+}

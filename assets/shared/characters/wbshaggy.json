@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				131,
+				-94
+			],
+			"anim": "singLEFT",
+			"fps": 30,
+			"name": "b_Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				104,
+				-140
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "b_Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				119,
+				-106
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "b_Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-16,
+				115
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "b_Up",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 25,
+			"name": "b_Idle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/shaggy_green",
+	"position": [
+		-220,
+		-250
+	],
+	"healthicon": "wbshaggy",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		-120,
+		70
+	],
+	"sing_duration": 6.1,
+	"scale": 1.1
+}
