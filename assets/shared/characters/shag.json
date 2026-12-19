@@ -1,0 +1,63 @@
+{
+	"animations": [
+		{
+			"offsets": [97, 48],
+			"indices": [0, 1, 2, 1, 1, 0],
+			"fps": 20,
+			"anim": "idle",
+			"loop": false,
+			"name": "Shaggy Idle"
+		},
+		{
+			"offsets": [36, 32],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Shaggy Sing Note LEFT"
+		},
+		{
+			"offsets": [98, 49],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Shaggy Sing Note DOWN"
+		},
+		{
+			"offsets": [94, 43],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "Shaggy Sing Note UP"
+		},
+		{
+			"offsets": [144, 22],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Shaggy Sing Note RIGHT"
+		},
+		{
+			"offsets": [79, 51],
+			"indices": [],
+			"fps": 24,
+			"anim": "hey",
+			"loop": false,
+			"name": "Shaggy Hey"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/shag",
+	"position": [0, 0],
+	"healthicon": "shag-icon",
+	"flip_x": false,
+	"healthbar_colors": [12, 155, 0],
+	"camera_position": [-250, -100],
+	"sing_duration": 4,
+	"scale": 1.5,
+	"_editor_isPlayer": false
+}
