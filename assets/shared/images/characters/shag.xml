@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="shag.png">
+	<SubTexture name="Shaggy Idle0000" x="0" y="0" width="560" height="680" frameX="0" frameY="0" frameWidth="560" frameHeight="680"/>
+	<SubTexture name="Shaggy Idle0001" x="560" y="0" width="560" height="680" frameX="0" frameY="0" frameWidth="560" frameHeight="680"/>
+	<SubTexture name="Shaggy Idle0002" x="1120" y="0" width="560" height="680" frameX="0" frameY="0" frameWidth="560" frameHeight="680"/>
+	<SubTexture name="Shaggy Sing Note LEFT0000" x="1680" y="0" width="560" height="680" frameX="0" frameY="0" frameWidth="560" frameHeight="680"/>
+	<SubTexture name="Shaggy Sing Note LEFT0001" x="2240" y="0" width="560" height="680" frameX="0" frameY="0" frameWidth="560" frameHeight="680"/>
+	<SubTexture name="Shaggy Sing Note RIGHT0000" x="0" y="680" width="560" height="680" frameX="0" frameY="0" frameWidth="560" frameHeight="680"/>
+	<SubTexture name="Shaggy Sing Note RIGHT0001" x="560" y="680" width="560" height="680" frameX="0" frameY="0" frameWidth="560" frameHeight="680"/>
+	<SubTexture name="Shaggy Sing Note DOWN0000" x="1120" y="680" width="560" height="680" frameX="0" frameY="0" frameWidth="560" frameHeight="680"/>
+	<SubTexture name="Shaggy Sing Note DOWN0001" x="1680" y="680" width="560" height="680" frameX="0" frameY="0" frameWidth="560" frameHeight="680"/>
+	<SubTexture name="Shaggy Sing Note UP0000" x="2240" y="680" width="560" height="680" frameX="0" frameY="0" frameWidth="560" frameHeight="680"/>
+	<SubTexture name="Shaggy Sing Note UP0001" x="0" y="1360" width="560" height="680" frameX="0" frameY="0" frameWidth="560" frameHeight="680"/>
+	<SubTexture name="Shaggy Hey0000" x="560" y="1360" width="560" height="680" frameX="0" frameY="0" frameWidth="560" frameHeight="680"/>
+	<SubTexture name="Shaggy Scream0000" x="1120" y="1360" width="560" height="680" frameX="0" frameY="0" frameWidth="560" frameHeight="680"/>
+</TextureAtlas>
